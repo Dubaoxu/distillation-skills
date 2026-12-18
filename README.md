@@ -91,7 +91,7 @@ cd distillation-skills/academic-research-skills
 python -m pip install -r requirements-dev.txt
 ```
 
-如果使用下载的 ZIP，解压后进入包含 `SKILL.md` 和 `scripts/` 的 `academic-research-skills` 目录。此 v4.0.0 改版在推送前仅存在于本地预览；上述 GitHub 克隆方式在改版推送后才会取得新版。
+如果使用下载的 ZIP，解压后进入包含 `SKILL.md` 和 `scripts/` 的 `academic-research-skills` 目录。GitHub 的 main 分支已包含整合版 v4.0.0。请按[快速开始](academic-research-skills/QUICKSTART.md)安装统一入口 `academic-research-skills`，无需分别安装旧版的调研、写作、评审和编排入口。
 
 ### 2. 安装到实际工作项目
 
